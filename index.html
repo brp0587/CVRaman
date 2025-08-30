@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C.V. Raman: A Legacy of Light</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #FDFBF6;
+            color: #3C3633;
+        }
+        .font-sans {
+            font-family: 'Inter', sans-serif;
+        }
+        .nav-btn {
+            transition: all 0.3s ease;
+        }
+        .nav-btn.active {
+            background-color: #A0937D;
+            color: #FDFBF6;
+            transform: scale(1.05);
+        }
+        .card {
+            background-color: #FFFFFF;
+            border-left: 5px solid #A0937D;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        h1, h2, h3 {
+            font-family: 'Garamond', serif;
+        }
+        .footer-text {
+            color: #A0937D;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans min-h-screen">
+
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-bold text-[#776B5D]" data-lang-key="title_header">C.V. Raman: A Legacy of Light</h1>
+            </div>
+            <div class="flex items-center space-x-2 bg-[#F0EBE3] p-1 rounded-full">
+                <button id="lang-en" class="nav-btn px-4 py-2 text-sm font-semibold rounded-full active">English</button>
+                <button id="lang-gu" class="nav-btn px-4 py-2 text-sm font-semibold rounded-full">ગુજરાતી</button>
+                <button id="lang-hi" class="nav-btn px-4 py-2 text-sm font-semibold rounded-full">हिन्दी</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 pt-20 py-12">
+        
+        <section id="hero" class="text-center mb-16">
+            <h2 class="text-5xl font-bold mb-4" data-lang-key="hero_title">Sir Chandrasekhara Venkata Raman</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto" data-lang-key="hero_subtitle">An interactive look into the life and groundbreaking discoveries of India's first Nobel laureate in Physics.</p>
+        </section>
+
+        <div class="space-y-12">
+
+            <div class="card p-8 rounded-lg shadow-md">
+                <h3 class="text-3xl font-bold mb-4" data-lang-key="bio_title">Early Life and Career</h3>
+                <p class="mb-4 text-gray-700" data-lang-key="bio_p1">Born in Tiruchirappalli, Tamil Nadu, C.V. Raman was a brilliant student from a young age. He earned his master's degree in physics from Presidency College, Madras, at just 19 years old. Despite his immense passion for science, he began his career as a civil servant in the Indian Finance Department, as there were limited opportunities for scientific research in India at that time.</p>
+                <p class="mb-4 text-gray-700" data-lang-key="bio_p2">However, his scientific curiosity never faded. He used his spare time to conduct experiments in a makeshift laboratory at the Indian Association for the Cultivation of Science (IACS) in Kolkata. His dedication eventually led him to a professorship at the University of Calcutta, where he could fully pursue his research in physics.</p>
+            </div>
+
+            <div class="card p-8 rounded-lg shadow-md">
+                <h3 class="text-3xl font-bold mb-4" data-lang-key="raman_effect_title">The Raman Effect</h3>
+                <p class="mb-4 text-gray-700" data-lang-key="raman_effect_p1">While on a sea voyage to Europe in 1921, Raman was fascinated by the deep blue color of the Mediterranean Sea. He correctly theorized that the color was not a reflection of the sky, but was caused by the **scattering of sunlight by water molecules**. This observation inspired him to dedicate his research to the science of light scattering.</p>
+                <p class="mb-4 text-gray-700" data-lang-key="raman_effect_p2">In 1928, along with his student K.S. Krishnan, Raman discovered a phenomenon now known as the **Raman Effect**. When a beam of light passes through a transparent substance like a liquid, most of the light passes straight through. However, a very small fraction of the light is scattered in other directions. He found that some of this scattered light had a different wavelength (and thus a different color) than the original light. This change in wavelength is known as the **Raman Shift**.</p>
+                
+                <p class="text-gray-700" data-lang-key="raman_effect_p3">The Raman Effect was a major breakthrough because it provided a powerful new tool for scientists to study the molecular structure of different materials. It proved that light could lose or gain energy when interacting with molecules, a phenomenon of **inelastic scattering**. This discovery earned him the 1930 Nobel Prize in Physics, making him the first Indian and first Asian to receive the award for science.</p>
+            </div>
+
+            <div class="card p-8 rounded-lg shadow-md">
+                <h3 class="text-3xl font-bold mb-4" data-lang-key="other_contributions_title">Other Key Contributions</h3>
+                <ul class="list-disc list-inside space-y-2 text-gray-700">
+                    <li data-lang-key="contribution_1">Raman conducted extensive research on the **acoustics of musical instruments**, particularly the violin, sitar, and tabla. His work was fundamental to understanding how these instruments produce their sound.</li>
+                    <li data-lang-key="contribution_2">He studied the **properties of diamonds and other crystals**, exploring their optical and structural characteristics. This research laid the groundwork for modern material science.</li>
+                    <li data-lang-key="contribution_3">His pioneering work on the **vibrations of crystal lattices** contributed to the field of solid-state physics.</li>
+                </ul>
+            </div>
+
+            <div class="card p-8 rounded-lg shadow-md">
+                <h3 class="text-3xl font-bold mb-4" data-lang-key="legacy_title">A Lasting Legacy</h3>
+                <p class="mb-4 text-gray-700" data-lang-key="legacy_p1">C.V. Raman's impact goes far beyond his scientific discoveries. He was a visionary who championed the cause of science in India. After winning the Nobel Prize, he established the **Raman Research Institute** in Bengaluru, a world-class center for scientific study. The institute continues to be a hub for physics research today.</p>
+                <p class="text-gray-700" data-lang-key="legacy_p2">He inspired generations of Indian scientists and his birthday, November 7th, is celebrated as **National Science Day** in India to commemorate the discovery of the Raman Effect.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-8 mt-12 border-t border-gray-200">
+        <p class="text-gray-500 footer-text" data-lang-key="footer_text">An interactive tribute to the life and work of Sir C.V. Raman.</p>
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                title_header: "C.V. Raman: A Legacy of Light",
+                hero_title: "Sir Chandrasekhara Venkata Raman",
+                hero_subtitle: "An interactive look into the life and groundbreaking discoveries of India's first Nobel laureate in Physics.",
+                bio_title: "Early Life and Career",
+                bio_p1: "Born in Tiruchirappalli, Tamil Nadu, C.V. Raman was a brilliant student from a young age. He earned his master's degree in physics from Presidency College, Madras, at just 19 years old. Despite his immense passion for science, he began his career as a civil servant in the Indian Finance Department, as there were limited opportunities for scientific research in India at that time.",
+                bio_p2: "However, his scientific curiosity never faded. He used his spare time to conduct experiments in a makeshift laboratory at the Indian Association for the Cultivation of Science (IACS) in Kolkata. His dedication eventually led him to a professorship at the University of Calcutta, where he could fully pursue his research in physics.",
+                raman_effect_title: "The Raman Effect",
+                raman_effect_p1: "While on a sea voyage to Europe in 1921, Raman was fascinated by the deep blue color of the Mediterranean Sea. He correctly theorized that the color was not a reflection of the sky, but was caused by the **scattering of sunlight by water molecules**. This observation inspired him to dedicate his research to the science of light scattering.",
+                raman_effect_p2: "In 1928, along with his student K.S. Krishnan, Raman discovered a phenomenon now known as the **Raman Effect**. When a beam of light passes through a transparent substance like a liquid, most of the light passes straight through. However, a very small fraction of the light is scattered in other directions. He found that some of this scattered light had a different wavelength (and thus a different color) than the original light. This change in wavelength is known as the **Raman Shift**.",
+                raman_effect_p3: "The Raman Effect was a major breakthrough because it provided a powerful new tool for scientists to study the molecular structure of different materials. It proved that light could lose or gain energy when interacting with molecules, a phenomenon of **inelastic scattering**. This discovery earned him the 1930 Nobel Prize in Physics, making him the first Indian and first Asian to receive the award for science.",
+                other_contributions_title: "Other Key Contributions",
+                contribution_1: "Raman conducted extensive research on the **acoustics of musical instruments**, particularly the violin, sitar, and tabla. His work was fundamental to understanding how these instruments produce their sound.",
+                contribution_2: "He studied the **properties of diamonds and other crystals**, exploring their optical and structural characteristics. This research laid the groundwork for modern material science.",
+                contribution_3: "His pioneering work on the **vibrations of crystal lattices** contributed to the field of solid-state physics.",
+                legacy_title: "A Lasting Legacy",
+                legacy_p1: "C.V. Raman's impact goes far beyond his scientific discoveries. He was a visionary who championed the cause of science in India. After winning the Nobel Prize, he established the **Raman Research Institute** in Bengaluru, a world-class center for scientific study. The institute continues to be a hub for physics research today.",
+                legacy_p2: "He inspired generations of Indian scientists and his birthday, November 7th, is celebrated as **National Science Day** in India to commemorate the discovery of the Raman Effect.",
+                footer_text: "An interactive tribute to the life and work of Sir C.V. Raman."
+            },
+            gu: {
+                title_header: "સી.વી. રામન: પ્રકાશનો વારસો",
+                hero_title: "સર ચંદ્રશેખર વેંકટ રામન",
+                hero_subtitle: "ભારતના પ્રથમ ભૌતિકશાસ્ત્રના નોબેલ પુરસ્કાર વિજેતાના જીવન અને ક્રાંતિકારી શોધો પર એક ઇન્ટરેક્ટિવ નજર.",
+                bio_title: "પ્રારંભિક જીવન અને કારકિર્દી",
+                bio_p1: "તિરુચિરાપલ્લી, તમિલનાડુમાં જન્મેલા, સી.વી. રામન નાનપણથી જ એક તેજસ્વી વિદ્યાર્થી હતા. તેમણે માત્ર ૧૯ વર્ષની ઉંમરે પ્રેસિડેન્સી કૉલેજ, મદ્રાસમાંથી ભૌતિકશાસ્ત્રમાં માસ્ટર ડિગ્રી મેળવી. વિજ્ઞાન પ્રત્યેના તેમના પ્રચંડ જુસ્સા છતાં, તેમણે ભારતીય નાણા વિભાગમાં સરકારી કર્મચારી તરીકે કારકિર્દીની શરૂઆત કરી, કારણ કે તે સમયે ભારતમાં વૈજ્ઞાનિક સંશોધન માટે મર્યાદિત તકો હતી.",
+                bio_p2: "જોકે, તેમની વૈજ્ઞાનિક જિજ્ઞાસા ક્યારેય ઓછી થઈ નહિ. તેઓ તેમના ફાજલ સમયનો ઉપયોગ કોલકાતામાં ઇન્ડિયન એસોસિએશન ફોર ધ કલ્ટીવેશન ઓફ સાયન્સ (IACS) ખાતેની કામચલાઉ પ્રયોગશાળામાં પ્રયોગો કરવા માટે કરતા. તેમના સમર્પણે આખરે તેમને કલકત્તા યુનિવર્સિટીમાં પ્રોફેસરશિપ તરફ દોરી, જ્યાં તેઓ સંપૂર્ણપણે ભૌતિકશાસ્ત્રમાં તેમના સંશોધનને આગળ ધપાવી શક્યા.",
+                raman_effect_title: "રામન ઇફેક્ટ",
+                raman_effect_p1: "૧૯૨૧ માં યુરોપની દરિયાઈ સફર દરમિયાન, રામન ભૂમધ્ય સમુદ્રના ઘેરા વાદળી રંગથી ખૂબ પ્રભાવિત થયા. તેમણે યોગ્ય રીતે સિદ્ધાંત આપ્યો કે રંગ આકાશનું પ્રતિબિંબ નહોતો, પરંતુ **પાણીના અણુઓ દ્વારા સૂર્યપ્રકાશના વિખેરવા (scattering) ને કારણે** હતો. આ અવલોકને તેમને તેમના સંશોધનને પ્રકાશના વિખેરવાના વિજ્ઞાનને સમર્પિત કરવા પ્રેર્યા.",
+                raman_effect_p2: "૧૯૨૮ માં, તેમના વિદ્યાર્થી કે.એસ. કૃષ્ણન સાથે, રામને એક ઘટના શોધી કાઢી જે હવે **રામન ઇફેક્ટ** તરીકે ઓળખાય છે. જ્યારે પ્રકાશનો કિરણ પ્રવાહી જેવા પારદર્શક પદાર્થમાંથી પસાર થાય છે, ત્યારે મોટાભાગનો પ્રકાશ સીધો પસાર થઈ જાય છે. જોકે, પ્રકાશનો ખૂબ જ નાનો ભાગ અન્ય દિશાઓમાં વિખેરાઈ જાય છે. તેમણે શોધી કાઢ્યું કે આ વિખેરાયેલા પ્રકાશના કેટલાક ભાગની તરંગલંબાઈ (અને તેથી અલગ રંગ) મૂળ પ્રકાશ કરતાં અલગ હતી. તરંગલંબાઈમાં આ ફેરફારને **રામન શિફ્ટ** તરીકે ઓળખવામાં આવે છે.",
+                raman_effect_p3: "રામન ઇફેક્ટ એક મોટી સફળતા હતી કારણ કે તેણે વૈજ્ઞાનિકોને વિવિધ સામગ્રીના પરમાણુ માળખાનો અભ્યાસ કરવા માટે એક શક્તિશાળી નવું સાધન પૂરું પાડ્યું. તેણે સાબિત કર્યું કે અણુઓ સાથે ક્રિયાપ્રતિક્રિયા કરતી વખતે પ્રકાશ ઊર્જા ગુમાવી અથવા મેળવી શકે છે, જે **ઇનઇલાસ્ટિક વિખેરવાની** એક ઘટના છે. આ શોધે તેમને ભૌતિકશાસ્ત્રમાં ૧૯૩૦ નોબેલ પુરસ્કાર અપાવ્યો, જેનાથી તેઓ વિજ્ઞાન માટે આ પુરસ્કાર મેળવનાર પ્રથમ ભારતીય અને પ્રથમ એશિયન બન્યા.",
+                other_contributions_title: "અન્ય મુખ્ય યોગદાન",
+                contribution_1: "રામને **સંગીતનાં વાદ્યોના એકોસ્ટિક્સ** પર વ્યાપક સંશોધન કર્યું, ખાસ કરીને વાયોલિન, સિતાર અને તબલા પર. તેમનું કાર્ય આ વાદ્યો કેવી રીતે અવાજ ઉત્પન્ન કરે છે તે સમજવા માટે મૂળભૂત હતું.",
+                contribution_2: "તેમણે **હીરા અને અન્ય સ્ફટિકોના ગુણધર્મો**નો અભ્યાસ કર્યો, તેમના ઓપ્ટિકલ અને માળખાકીય લક્ષણોની શોધ કરી. આ સંશોધને આધુનિક સામગ્રી વિજ્ઞાનનો પાયો નાખ્યો.",
+                contribution_3: "**ક્રિસ્ટલ જાળીઓના કંપનો** પરના તેમના અગ્રણી કાર્યએ સોલિડ-સ્ટેટ ફિઝિક્સના ક્ષેત્રમાં ફાળો આપ્યો.",
+                legacy_title: "એક સ્થાયી વારસો",
+                legacy_p1: "સી.વી. રામનની અસર તેમની વૈજ્ઞાનિક શોધો કરતાં ઘણી આગળ છે. તેઓ એક દૂરંદેશી હતા જેમણે ભારતમાં વિજ્ઞાનના હેતુને ચેમ્પિયન બનાવ્યો. નોબેલ પુરસ્કાર જીત્યા પછી, તેમણે બેંગલુરુમાં **રામન રિસર્ચ ઇન્સ્ટિટ્યૂટ**ની સ્થાપના કરી, જે વૈજ્ઞાનિક અભ્યાસ માટેનું એક વિશ્વ કક્ષાનું કેન્દ્ર છે. આજે પણ આ સંસ્થા ભૌતિકશાસ્ત્રના સંશોધન માટેનું કેન્દ્ર બની રહી છે.",
+                legacy_p2: "તેમણે ભારતીય વૈજ્ઞાનિકોની પેઢીઓને પ્રેરણા આપી અને તેમની જન્મજયંતિ, ૭ નવેમ્બર, રામન ઇફેક્ટની શોધની યાદમાં ભારતમાં **રાષ્ટ્રીય વિજ્ઞાન દિવસ** તરીકે ઉજવવામાં આવે છે.",
+                footer_text: "સર સી.વી. રામનના જીવન અને કાર્ય માટે એક ઇન્ટરેક્ટિવ શ્રદ્ધાંજલિ."
+            },
+            hi: {
+                title_header: "सी.वी. रामन: प्रकाश की एक विरासत",
+                hero_title: "सर चंद्रशेखर वेंकट रामन",
+                hero_subtitle: "भारत के पहले भौतिकी के नोबेल पुरस्कार विजेता के जीवन और अभूतपूर्व खोजों पर एक इंटरैक्टिव नज़र।",
+                bio_title: "प्रारंभिक जीवन और करियर",
+                bio_p1: "तिरुचिरापल्ली, तमिलनाडु में जन्मे, सी.वी. रामन कम उम्र से ही एक प्रतिभाशाली छात्र थे। उन्होंने केवल 19 साल की उम्र में प्रेसीडेंसी कॉलेज, मद्रास से भौतिकी में मास्टर डिग्री प्राप्त की। विज्ञान के प्रति अपने अथाह जुनून के बावजूद, उन्होंने भारतीय वित्त विभाग में एक सिविल सेवक के रूप में अपना करियर शुरू किया, क्योंकि उस समय भारत में वैज्ञानिक अनुसंधान के लिए सीमित अवसर थे।",
+                bio_p2: "हालांकि, उनकी वैज्ञानिक जिज्ञासा कभी कम नहीं हुई। उन्होंने अपने खाली समय का उपयोग कोलकाता में इंडियन एसोसिएशन फॉर द कल्टिवेशन ऑफ साइंस (IACS) में एक अस्थायी प्रयोगशाला में प्रयोग करने के लिए किया। उनके समर्पण ने अंततः उन्हें कलकत्ता विश्वविद्यालय में एक प्रोफेसरशिप मिली, जहाँ वे पूरी तरह से भौतिकी में अपने शोध को आगे बढ़ा सके।",
+                raman_effect_title: "रामन प्रभाव",
+                raman_effect_p1: "1921 में यूरोप की समुद्री यात्रा के दौरान, रामन भूमध्य सागर के गहरे नीले रंग से बहुत प्रभावित हुए थे। उन्होंने सही ढंग से यह सिद्धांत दिया कि यह रंग आकाश का प्रतिबिंब नहीं था, बल्कि **पानी के अणुओं द्वारा सूर्य के प्रकाश के बिखरने (scattering) के कारण** था। इस अवलोकन ने उन्हें अपने शोध को प्रकाश के बिखरने के विज्ञान को समर्पित करने के लिए प्रेरित किया।",
+                raman_effect_p2: "1928 में, अपने छात्र के.एस. कृष्णन के साथ, रामन ने एक घटना की खोज की जिसे अब **रामन प्रभाव** के रूप में जाना जाता है। जब प्रकाश की एक किरण किसी तरल जैसे पारदर्शी पदार्थ से गुजरती है, तो अधिकांश प्रकाश सीधे गुजर जाता है। हालांकि, प्रकाश का एक बहुत छोटा अंश अन्य दिशाओं में बिखर जाता है। उन्होंने पाया कि इस बिखरे हुए प्रकाश के कुछ हिस्से में मूल प्रकाश की तुलना में एक अलग तरंग दैर्ध्य (और इस प्रकार एक अलग रंग) था। तरंग दैर्ध्य में इस बदलाव को **रामन शिफ्ट** के रूप में जाना जाता है।",
+                raman_effect_p3: "रामन प्रभाव एक बड़ी सफलता थी क्योंकि इसने वैज्ञानिकों को विभिन्न सामग्रियों की आणविक संरचना का अध्ययन करने के लिए एक शक्तिशाली नया उपकरण प्रदान किया। इसने साबित किया कि प्रकाश अणुओं के साथ बातचीत करते समय ऊर्जा खो सकता है या प्राप्त कर सकता है, जो **इनइलास्टिक बिखरने** की एक घटना है। इस खोज ने उन्हें 1930 में भौतिकी का नोबेल पुरस्कार दिलाया, जिससे वे विज्ञान के लिए यह पुरस्कार प्राप्त करने वाले पहले भारतीय और पहले एशियाई बने।",
+                other_contributions_title: "अन्य मुख्य योगदान",
+                contribution_1: "रामन ने **संगीत वाद्ययंत्रों के ध्वनिकी** पर व्यापक शोध किया, विशेष रूप से वायलिन, सितार और तबला पर। उनका काम यह समझने के लिए मौलिक था कि ये वाद्ययंत्र अपनी ध्वनि कैसे उत्पन्न करते हैं।",
+                contribution_2: "उन्होंने **हीरे और अन्य क्रिस्टल के गुणों** का अध्ययन किया, उनके ऑप्टिकल और संरचनात्मक विशेषताओं की खोज की। इस शोध ने आधुनिक सामग्री विज्ञान की नींव रखी।",
+                contribution_3: "**क्रिस्टल जाली के कंपन** पर उनके अग्रणी कार्य ने ठोस-अवस्था भौतिकी के क्षेत्र में योगदान दिया।",
+                legacy_title: "एक स्थायी विरासत",
+                legacy_p1: "सी.वी. रामन का प्रभाव उनकी वैज्ञानिक खोजों से कहीं अधिक है। वह एक दूरदर्शी थे जिन्होंने भारत में विज्ञान के कारण का समर्थन किया। नोबेल पुरस्कार जीतने के बाद, उन्होंने बेंगलुरु में **रामन रिसर्च इंस्टीट्यूट** की स्थापना की, जो वैज्ञानिक अध्ययन के लिए एक विश्व स्तरीय केंद्र है। यह संस्थान आज भी भौतिकी अनुसंधान का केंद्र बना हुआ है।",
+                legacy_p2: "उन्होंने भारतीय वैज्ञानिकों की पीढ़ियों को प्रेरित किया और रामन प्रभाव की खोज की याद में उनके जन्मदिन, 7 नवंबर को भारत में **राष्ट्रीय विज्ञान दिवस** के रूप में मनाया जाता है।",
+                footer_text: "सर सी.वी. रामन के जीवन और कार्य के लिए एक इंटरैक्टिव श्रद्धांजलि।"
+            }
+        };
+
+        let currentLang = 'en';
+        let resizeObserver;
+
+        function changeLanguage(lang) {
+            currentLang = lang;
+            document.querySelectorAll('[data-lang-key]').forEach(el => {
+                const key = el.getAttribute('data-lang-key');
+                const translation = translations[lang][key] || translations['en'][key];
+                el.innerHTML = translation;
+            });
+            
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.getElementById(`lang-${lang}`).classList.add('active');
+            
+            postMessageHeight();
+        }
+
+        function postMessageHeight() {
+            const body = document.body;
+            const html = document.documentElement;
+            const height = Math.max(body.scrollHeight, body.offsetHeight, html.clientHeight, html.scrollHeight, html.offsetHeight);
+            // The '*' is a wildcard, allowing communication with any parent origin.
+            window.parent.postMessage({ frameHeight: height }, "*");
+        }
+
+        window.onload = () => {
+            // Attach event listeners to the language buttons
+            document.getElementById('lang-en').addEventListener('click', () => changeLanguage('en'));
+            document.getElementById('lang-gu').addEventListener('click', () => changeLanguage('gu'));
+            document.getElementById('lang-hi').addEventListener('click', () => changeLanguage('hi'));
+
+            // Set the initial language
+            changeLanguage('en');
+
+            // Set up a MutationObserver to listen for DOM changes
+            const targetNode = document.body;
+            const config = { childList: true, subtree: true, attributes: true, characterData: true };
+            const observer = new MutationObserver(() => {
+                // Post the new height every time a mutation is observed
+                postMessageHeight();
+            });
+
+            // Start observing the target node for configured mutations
+            observer.observe(targetNode, config);
+
+            // Also send height on window resize and initial load as a fallback
+            window.addEventListener('resize', postMessageHeight);
+            postMessageHeight();
+        };
+    </script>
+</body>
+</html>
